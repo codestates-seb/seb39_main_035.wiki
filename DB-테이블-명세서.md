@@ -1,0 +1,1 @@
+[DB 테이블 명세서](https://hyeongseobs-organization.gitbook.io/db-schema/basics/db-schema)
