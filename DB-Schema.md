@@ -1,0 +1,1 @@
+[DB Schema](https://hyeongseobs-organization.gitbook.io/db-schema/basics/db-schema)
