@@ -1,1 +1,1 @@
-[## API Document](https://hyeongseobs-organization.gitbook.io/undefined/)
+[API Document](https://hyeongseobs-organization.gitbook.io/undefined/)
